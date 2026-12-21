@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本親子跨年行程</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="七天六夜的京都、名古屋、大阪親子跨年旅行行程表。依日期列出每天的時間、交通、景點、雨天備案、要先訂的票，以及年底休館的地方。橘色天空配新幹線與四個城市地標的插畫開頭，手機可讀。也可稱為 itinerary、旅遊行程、travel plan。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1c1210);--alt:light-dark(#fff0e0,#291a15);--ink:light-dark(#2a130b,#ffeee0);--soft:light-dark(#6d4a3c,#d3b3a2);
+--sky1:light-dark(#f4743b,#7a2f1b);--sky2:light-dark(#ffc56b,#c9622f);--skyink:light-dark(#2a0f06,#fff2e5);
+--far:light-dark(#d9552a,#5b2014);--near:light-dark(#a83618,#3b130c);--ground:light-dark(#5a1d10,#210b07);
+--blue:light-dark(#0b4ea2,#8fbcff);--red:light-dark(#c01f2e,#ff8b85);--line:light-dark(#ecd2bd,#4b3228);--dot:light-dark(#e65a22,#ff9458)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+a{white-space:nowrap;color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:3px}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1080px;margin-inline:auto}
+.alt{background:var(--alt)}
+.hero{background:linear-gradient(var(--sky1),var(--sky2) 78%);color:var(--skyink);padding-top:clamp(28px,5vw,56px)}
+.hero .in{padding-inline:max(5vw,16px);max-width:calc(1080px + 10vw)}
+h1{font-size:clamp(33px,6.4vw,52px);line-height:1.12;font-weight:900;text-wrap:balance}
+.hero p{margin-top:12px;font-weight:500;max-width:44em}
+.hero svg{display:block;width:100%;margin:8px 0 -1px}
+.stops{background:var(--ground);color:#fff2e5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));text-align:center;padding-block:14px 18px}
+.stops b{display:block;font-size:clamp(17px,3.4vw,24px);font-weight:900;line-height:1.3}
+.stops span{font:600 clamp(13px,2.2vw,16px)/1.3 Barlow,"Noto Sans TC",sans-serif}
+nav{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+nav div{display:flex;gap:4px;overflow-x:auto;max-width:1080px;margin-inline:auto;padding:6px max(2vw,10px)}
+nav a{flex:none;padding:10px 13px;min-height:44px;color:var(--ink);text-decoration:none;font-weight:700;border-radius:8px}
+nav a:hover{background:var(--alt)}
+h2{font-size:clamp(25px,4vw,34px);font-weight:900;line-height:1.25;text-wrap:balance}
+.lead{margin-top:10px;max-width:38em}
+.day{display:grid;gap:22px}
+.date{display:flex;align-items:baseline;gap:10px;color:var(--dot)}
+.date b{font:700 clamp(54px,10vw,84px)/.9 Barlow,sans-serif}
+.date span{font-weight:700;font-size:18px;color:var(--ink)}
+.stay{margin-top:14px;color:var(--soft);font-size:15px}
+.stay b{display:block;color:var(--ink);font-size:16px}
+.tl{list-style:none;padding:0;position:relative}
+.tl li{display:grid;grid-template-columns:58px 22px minmax(0,1fr);gap:0 8px;padding-bottom:22px;position:relative}
+.tl li::before{content:"";position:absolute;left:75px;top:12px;bottom:-12px;width:4px;background:var(--line)}
+.tl li.go::before{background:var(--blue)}
+.tl li:last-child::before{display:none}
+.tl li:last-child{padding-bottom:0}
+.tl time{font:700 18px/1.5 Barlow,"Noto Sans TC",sans-serif;text-align:right}
+.tl i{width:18px;height:18px;border-radius:50%;background:var(--dot);border:4px solid var(--here,var(--bg));box-shadow:0 0 0 2px var(--dot);margin:5px 0 0 2px;position:relative}
+.alt .tl i{--here:var(--alt)}
+.go i{background:var(--blue);box-shadow:0 0 0 2px var(--blue)}
+.tl h3{font-size:18px;font-weight:700;line-height:1.45}
+.tl p{color:var(--soft);max-width:36em}
+.must{background:var(--red);color:light-dark(#fff,#2a0b08);font-size:13px;font-weight:700;border-radius:4px;padding:2px 7px;margin-inline-start:6px;white-space:nowrap}
+.plan{margin-top:22px;padding:16px 18px;border-radius:10px;background:var(--alt)}
+.alt .plan{background:var(--bg)}
+.plan b{color:var(--red)}
+.plan p+p{margin-top:8px}
+.book{list-style:none;padding:0;margin-top:22px;display:grid;gap:0;border-top:2px solid var(--ink)}
+.book li{display:grid;grid-template-columns:74px minmax(0,1fr);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.book time{font:700 22px/1.35 Barlow,sans-serif;color:var(--dot)}
+.book p{color:var(--soft);grid-column:2}
+.shut{margin-top:22px;display:grid;gap:14px}
+.shut div{display:grid;gap:4px}
+.shut dt{font-weight:700}
+.shut dd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
+.shut dd span{font:600 14px/1 Barlow,sans-serif;text-align:center;padding:9px 0;border-radius:4px;background:var(--bg);color:var(--soft)}
+.shut dd .x{background:var(--red);color:light-dark(#fff,#2a0b08)}
+.key{margin-top:12px;font-size:14px;color:var(--soft)}
+footer{background:var(--ground);color:#ffe9d8;font-size:15px}
+@media(min-width:820px){
+.day{grid-template-columns:250px minmax(0,1fr);gap:48px}
+.shut div{grid-template-columns:250px minmax(0,1fr);align-items:center;gap:48px}
+.book li{grid-template-columns:90px 260px minmax(0,1fr)}.book p{grid-column:3}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="in">
+<h1>京都、名古屋、大阪<br>親子跨年七日</h1>
+<p>2026/12/26（六）到 2027/1/1（五）。去程飛關西機場，回程從神戶機場起飛。</p>
+</div>
+<svg viewBox="0 0 1200 400" role="img" aria-label="夕陽下的新幹線，後方依序是京都五重塔、名古屋城、大阪摩天輪與神戶港塔">
+<defs><linearGradient id="tr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9dfe8"/></linearGradient><clipPath id="cp"><path d="M-20 256H760C880 256 985 282 1085 332C1103 341 1104 356 1080 356H-20Z"/></clipPath></defs>
+<circle cx="600" cy="205" r="120" fill="#fff" opacity=".32"/>
+<path d="M0 262C130 200 230 222 330 238C470 178 560 212 690 232C820 176 960 200 1200 236V400H0Z" fill="var(--far)" opacity=".55"/>
+<g fill="var(--near)">
+<path d="M148 60h4V22h-4zM96 92Q150 78 204 92L190 74Q150 66 110 74ZM88 130Q150 114 212 130L196 110H104ZM80 170Q150 152 220 170L202 148H98ZM72 212Q150 192 228 212L208 188H92ZM62 256Q150 234 238 256L214 230H86Z"/>
+<path d="M124 88h52v26h-52zM120 126h60v26h-60zM116 166h68v26h-68zM112 208h76v28h-76zM106 250h88v60h-88z"/>
+<path d="M372 310L392 238H508L528 310ZM398 238V196H502V238ZM380 200Q450 176 520 200L500 178H400ZM412 178V146H488V178ZM396 150Q450 128 504 150L486 130H414ZM426 132V106H474V132ZM410 110Q450 90 490 110L470 84H430Z"/>
+<path d="M430 84q-12 -4 -10 -20q8 10 16 14zM470 84q12 -4 10 -20q-8 10 -16 14z" fill="#ffd66b"/>
+<path d="M1010 360Q1040 190 1020 60H1080Q1060 190 1090 360ZM1008 84H1092V50H1008ZM1026 50H1074V34H1026ZM1047 34h6V4h-6z" fill="var(--red)"/>
+</g>
+<g stroke="var(--near)" fill="none" stroke-width="7"><circle cx="750" cy="142" r="112"/><circle cx="750" cy="142" r="96" stroke-width="3"/><path d="M750 30V254M638 142H862M671 63L829 221M829 63L671 221" stroke-width="3"/><path d="M750 142L690 310M750 142L810 310" stroke-width="10"/></g>
+<g fill="#fff2dc"><circle cx="750" cy="30" r="11"/><circle cx="862" cy="142" r="11"/><circle cx="638" cy="142" r="11"/><circle cx="829" cy="63" r="11"/><circle cx="671" cy="63" r="11"/><circle cx="829" cy="221" r="11"/><circle cx="671" cy="221" r="11"/><circle cx="750" cy="142" r="13" fill="var(--near)"/></g>
+<rect y="356" width="1200" height="44" fill="var(--ground)"/>
+<g clip-path="url(#cp)"><rect x="-20" y="250" width="1140" height="110" fill="url(#tr)"/><path d="M-20 322H900Q1010 324 1100 344V332Q1010 312 900 310H-20Z" fill="#0b4ea2"/><path d="M-20 344H1100V360H-20Z" fill="#aab4c2"/>
+<path d="M838 268Q900 274 948 296L896 298Q858 296 838 286Z" fill="#1d2b3d"/><path d="M856 272L874 273L862 290L846 287Z" fill="#fff" opacity=".35"/></g>
+<g fill="#1d2b3d"><rect x="20" y="278" width="34" height="20" rx="5"/><rect x="76" y="278" width="34" height="20" rx="5"/><rect x="132" y="278" width="34" height="20" rx="5"/><rect x="188" y="278" width="34" height="20" rx="5"/><rect x="330" y="278" width="34" height="20" rx="5"/><rect x="386" y="278" width="34" height="20" rx="5"/><rect x="442" y="278" width="34" height="20" rx="5"/><rect x="498" y="278" width="34" height="20" rx="5"/><rect x="554" y="278" width="34" height="20" rx="5"/><rect x="610" y="278" width="34" height="20" rx="5"/></g>
+<g fill="none" stroke="#9aa6b6" stroke-width="2"><rect x="252" y="270" width="40" height="76" rx="4"/><rect x="676" y="270" width="40" height="76" rx="4"/></g>
+<rect y="366" width="1200" height="5" fill="#c9a28c"/>
+</svg>
+<div class="stops"><div><b>京都</b><span>12/26</span></div><div><b>名古屋</b><span>12/27–28</span></div><div><b>大阪</b><span>12/29–31</span></div><div><b>神戶</b><span>1/1 回程</span></div></div>
+</header>
+<nav aria-label="日期"><div><a href="#book">先訂票</a><a href="#d26">12/26</a><a href="#d27">12/27</a><a href="#d28">12/28</a><a href="#d29">12/29</a><a href="#d30">12/30</a><a href="#d31">12/31</a><a href="#d1">1/1</a><a href="#shut">年底休館</a></div></nav>
+<main>
+<section class="band alt" id="book"><div class="in">
+<h2>這些票要先訂，越上面越急</h2>
+<p class="lead">機票和關西機場到京都的車票已經有了。其他票如果還沒訂，照這個順序處理。</p>
+<ul class="book" id="books"></ul>
+</div></section>
+<div id="days"></div>
+<section class="band" id="shut"><div class="in">
+<h2>這些景點年底休館</h2>
+<dl class="shut" id="shuts"></dl>
+<p class="key">紅色是休館日。科學館、動植物園與兒童樂園的日期來自旅遊網站整理，其餘來自官方網站。</p>
+</div></section>
+</main>
+<footer class="band"><div class="in"><p>營業時間、票價和車次查證於 2026/12/21，年底可能臨時調整，出發前一天請再點官網確認。票價為每人日圓，電車時間以當天站內公告為準。</p></div></footer>
+<script>
+{
+const L=(t,u)=>`<a href="${u}">${t}</a>`;
+const U={kz:'https://www.kidzania.jp/koshien/',mop:'https://mitsui-shopping-park.com/mop/nagashima/',bus:'https://www.meitetsu-bus.co.jp/express/nagashimaonsen/',an:'https://www.nagoya-anpanman.jp/guide/',nb:'https://www.nagashima-onsen.co.jp/nabana/illumination/fee/index.html',lego:'https://www.legoland.jp/operation/info/opening-hours/opening-hours/',aq:'https://nagoyaaqua.jp/calendar/',kai:'https://www.kaiyukan.com/info/ticket/kaiyukan/',usj:'https://www.usj.co.jp/web/ja/jp/news/2026/1207',ka:'https://www.kyoto-aquarium.com/lp/winternightaqua/',ht:'https://www.kintetsu.co.jp/senden/hinotori/',ex:'https://smart-ex.jp/',kobe:'https://www.kairport.co.jp/access'};
+const M='<span class="must">要先訂</span>';
+const books=[
+['12/27','新幹線 京都→名古屋','12/25–1/5 的 Nozomi 全車對號，沒有自由座。指定席約 ¥6,110。'+L('smartEX',U.ex)],
+['12/30','KidZania 甲子園 第 1 部','12/21 查詢時第 1、2 部都還有名額。第 1 部兒童（3–15 歲）¥7,100、大人 ¥3,000。'+L('官網訂票',U.kz)],
+['12/29','近鐵特急 Hinotori 名古屋→大阪難波','避開 12/29 的新幹線返鄉人潮，一般座 ¥4,990。'+L('近鐵官網',U.ht)],
+['12/26','京都水族館夜間票','只在 Asoview 和樂天旅遊販售，現場不賣。'+L('活動頁',U.ka)],
+['12/28','樂高樂園日期票','週一但屬寒假，建議先買好。'+L('營業時間',U.lego)],
+['12/29','海遊館電子票','可指定入場時間，當天大人 ¥3,500。'+L('票價日曆',U.kai)],
+['12/31','環球影城門票','要去再買，當天只到 17:00。'+L('官方公告',U.usj)]];
+document.getElementById('books').innerHTML=books.map(b=>`<li><time>${b[0]}</time><b>${b[1]}</b><p>${b[2]}</p></li>`).join('');
+const days=[
+{id:'d26',d:'26',w:'12 月・週六',t:'抵達關西，直接進京都',s:'京都 東山區',n:'京阪「清水五條」站一帶',l:[
+[1,'09:20','桃園 T1 出發','12:50 抵達關西機場 T1。'],
+[1,'13:44','Haruka 特急往京都','約 80 分鐘，15:04 到。入境排隊久的話，下一班是 14:14 發、15:34 到。班次以手上的車票為準。'],
+[1,'15:40','京都站到住宿','電車在東福寺換京阪，到清水五條約 11 分鐘、¥330。帶行李和小孩，搭計程車比較輕鬆。'],
+[0,'16:30','放行李，在附近散步吃晚餐','想走遠一點可以上清水寺，12 月 18:00 關門。'],
+[0,'18:30','京都水族館 夜間限定場','18:30–20:00，最後入場 19:30。大人 ¥2,000、中小學生 ¥1,000、3 歲以上 ¥680。有海豚館的光影演出。']],
+p:'<b>小孩累了就跳過水族館。</b>這天很早起，早點睡比較好，隔天要趕上午的新幹線。'},
+{id:'d27',d:'27',w:'12 月・週日',t:'長島 outlet，晚上看燈海',s:'名古屋 中村區',n:'地下鐵東山線「本陣」站一帶',l:[
+[1,'08:10','離開住宿往京都站','清水五條到京都站約 17 分鐘。'],
+[1,'09:00','搭 Nozomi 到名古屋 '+M,'約 35 分鐘。訂 9 點前後的班次。'],
+[0,'09:40','寄放行李','先問房東能不能提早放行李，名古屋站到本陣只要 4 分鐘。不行就用車站置物櫃，年底很快會滿。'],
+[1,'10:30','名鐵巴士中心搭往長島溫泉的巴士','約 55 分鐘，大人 ¥1,500、兒童 ¥750，免預約。前一班是 10:15。'+L('時刻表',U.bus)],
+[0,'11:25','Mitsui Outlet Park Jazz Dream 長島','約 300 家店，日本最大級，10:00–20:00。前一天剛開始冬季特賣，加上週日，人會很多。'+L('官網',U.mop)],
+[0,'13:30','分頭行動：麵包超人博物館','同在長島度假區，適合學齡前。10:00–17:00，最後入場 16:00，1 歲起 ¥2,200–2,400。12/26–29 劇場停演。'+L('官網',U.an)],
+[0,'17:30','回程順路看名花之里燈海','巴士在「なばなの里」停車，約 15 分鐘。入場 ¥3,200（含 ¥1,000 金券），未上小學免費。'+L('官網',U.nb)],
+[1,'19:25','搭巴士回名古屋','約 20:05 到。假日末班 21:05 從なばなの里發車。']],
+p:'<b>想專心購物：</b>不去燈海，留在 outlet 到晚上，從長島溫泉搭 19:10 或 19:30 的巴士直接回名古屋。'},
+{id:'d28',d:'28',w:'12 月・週一',t:'整天留給樂高樂園',s:'名古屋 中村區',n:'地下鐵東山線「本陣」站一帶',l:[
+[1,'08:33','本陣搭車到金城埠頭','在名古屋站換青波線，約 41 分鐘、¥570。'],
+[0,'09:30','樂高樂園 '+M,'9:30–18:00。設施以幼兒到小學生為主，旁邊就是海洋生物館 Sea Life。'+L('營業時間',U.lego)],
+[0,'16:30','傍晚回名古屋站','逛車站百貨、買伴手禮。'],
+[0,'18:00','晚餐吃名古屋名物','味噌豬排、手羽先、棊子麵都適合小孩，車站內就有。']],
+p:'<b>下雨或小孩對樂高沒興趣：</b>改去'+L('名古屋港水族館',U.aq)+'，9:30–17:00，有海豚表演和虎鯨。這天雖然是週一，寒假照常開。'},
+{id:'d29',d:'29',w:'12 月・週二',t:'移動到大阪，下午看鯨鯊',s:'大阪 此花區',n:'JR／阪神「西九條」站一帶',l:[
+[0,'09:00','慢慢吃早餐、退房','名古屋的咖啡店早餐是在地特色，點飲料附吐司。'],
+[1,'11:00','近鐵 Hinotori 到大阪難波 '+M,'約 2 小時 5 分。座位寬，硬殼椅背往後躺不會壓到後面的人。'],
+[1,'13:10','難波換阪神線到西九條','約 13:18 到。先放行李、吃午餐。'],
+[1,'15:33','西九條到大阪港','在弁天町換地下鐵中央線，約 16 分鐘、¥390。'],
+[0,'16:00','海遊館','年底延長到 20:30。傍晚後燈光變暗，可以看到動物晚上的樣子。'+L('票價日曆',U.kai)],
+[0,'18:30','天保山晚餐與摩天輪','都在海遊館旁邊，走路就到。']],
+p:'<b>晚到或太累：</b>海遊館 12/30、12/31 也開到 20:30，可以換到別天。'},
+{id:'d30',d:'30',w:'12 月・週三',t:'KidZania 當一天小大人',s:'大阪 此花區',n:'JR／阪神「西九條」站一帶',l:[
+[1,'07:54','西九條到甲子園','在尼崎換一次車，13 分鐘、¥250。出東改札口走 14 分鐘。'],
+[0,'08:20','到門口排隊','8:30 開門。越早進去，越容易選到熱門職業。'],
+[0,'09:00','KidZania 甲子園 第 1 部 '+M,'9:00–15:00，兩部之間會清場。週三是 English Wednesday，會有英語活動。'+L('官網',U.kz)],
+[0,'15:00','LaLaport 甲子園休息','KidZania 就在商場裡，下午茶和補買東西都方便。'],
+[0,'17:30','回大阪吃晚餐','梅田選擇最多。想看招牌燈海就去道頓堀，人潮很擠，小孩要牽好。']],
+p:'<b>訂不到第 1 部：</b>改訂第 2 部 16:00–21:00，兒童 ¥4,900、大人 ¥2,500，上午先去海遊館或補眠。'},
+{id:'d31',d:'31',w:'12 月・週四',t:'跨年日：環球影城或慢慢逛',s:'大阪 此花區',n:'JR／阪神「西九條」站一帶',l:[
+[1,'08:07','西九條到環球城','直達 5 分鐘、¥180。'],
+[0,'09:00','環球影城 '+M,'9:00–17:00，一般門票 17:00 就要離場。想去任天堂世界要早到，人多時需要整理券。晚上的跨年場要另外買票。'+L('官方公告',U.usj)],
+[0,'17:30','早點吃跨年蕎麥麵','很多店傍晚就打烊，先決定好餐廳，或到超市買回住宿吃。'],
+[0,'20:00','收行李','隔天早上要出發，今晚先收好。']],
+p:'<p><b>不去環球影城：</b>上午到大阪城公園散步，天守閣休館，外觀和公園照樣能逛。中午到心齋橋、道頓堀，傍晚前回住宿。</p><p><b>要在外面跨年：</b>地下鐵和阪神電車沒有通宵。JR 環狀線與夢咲線會加開到凌晨 3 點左右，西九條兩條線都有停。</p>'},
+{id:'d1',d:'1',w:'1 月・週五',t:'元旦從神戶機場回高雄',s:'回程',n:'',l:[
+[1,'09:26','西九條搭阪神電車到神戶三宮','換 Port Liner 到神戶機場，全程 69 分鐘、¥660，10:35 到。最晚搭 09:46 那班。'],
+[1,'10:35','到第 2 航廈','從車站走路約 10 分鐘，也有免費接駁車。'+L('交通說明',U.kobe)],
+[1,'13:15','神戶機場 T2 出發','16:00 抵達高雄國際機場。']],
+p:'<b>是神戶機場，不是關西機場。</b>兩個機場隔著大阪灣，走錯就趕不上。元旦很多店沒開，早餐前一天先買。'}];
+document.getElementById('days').innerHTML=days.map((x,i)=>`<section class="band${i%2?' alt':''}" id="${x.id}"><div class="in day"><div><div class="date"><b>${x.d}</b><span>${x.w}</span></div><p class="stay">${x.n?'住 ':''}<b>${x.s}</b>${x.n}</p></div><div><h2 style="margin-bottom:22px">${x.t}</h2><ol class="tl">${x.l.map(s=>`<li class="${s[0]?'go':''}"><time>${s[1]}</time><i></i><div><h3>${s[2]}</h3><p>${s[3]}</p></div></li>`).join('')}</ol><div class="plan">${x.p.startsWith('<p>')?x.p:`<p>${x.p}</p>`}</div></div></div></section>`).join('');
+const D=[26,27,28,29,30,31,1];
+const shut=[['大阪城天守閣',[28,29,30,31,1]],['名古屋城',[29,30,31,1]],['磁浮鐵道館（名古屋）',[28,29,30,31,1]],['吉卜力公園',[28,29,30,31,1]],['名古屋市科學館',[28,29,30,31,1]],['東山動植物園（名古屋）',[28,29,30,31,1]],['天王寺動物園（大阪）',[28,29,30,31]],['Kids Plaza 大阪',[28,29,30,31,1]]];
+document.getElementById('shuts').innerHTML=shut.map(s=>`<div><dt>${s[0]}</dt><dd>${D.map(d=>`<span class="${s[1].includes(d)?'x':''}"${s[1].includes(d)?' title="休館"':''}>${d===1?'1/1':'12/'+d}</span>`).join('')}</dd></div>`).join('');
+}
+</script>
+</body>
+</html>
